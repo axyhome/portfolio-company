@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Company</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#f4f7fb;
+}
+
+header{
+background:#2563eb;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.hero{
+padding:100px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+color:#555;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:15px 30px;
+background:#2563eb;
+color:white;
+text-decoration:none;
+border-radius:10px;
+}
+
+footer{
+background:#111827;
+color:white;
+padding:20px;
+text-align:center;
+margin-top:100px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h2>PT. PORTFOLIO COMPANY</h2>
+</header>
+
+<section class="hero">
+<h1>Website Berhasil Online 🚀</h1>
+<p>Ini adalah website perusahaan profesional.</p>
+
+<a href="#" class="btn">
+Hubungi Kami
+</a>
+</section>
+
+<footer>
+© 2026 Portfolio Company
+</footer>
+
+</body>
+</html>
